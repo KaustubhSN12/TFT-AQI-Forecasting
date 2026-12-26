@@ -10,7 +10,7 @@
 
 **Temporal Fusion Transformer v3 · Autoregressive Multi-Quantile Prediction · 10 Indian Cities**
 
-[🚀 Live Demo](https://24tas-aqiforecast.streamlit.app/) · [📄 Research Paper](#research-paper) · [📊 Results](#results) · [🛠️ Installation](#installation)
+[🚀 Live Demo](https://24tas-aqiforecast.streamlit.app/) · [📄 Research Paper](https://doi.org/10.5281/zenodo.19595343) · [📊 Results](#results) · [🛠️ Installation](#installation)
 
 </div>
 
